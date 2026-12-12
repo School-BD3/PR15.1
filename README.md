@@ -158,4 +158,3 @@ chmod +x scripts/backup.sh scripts/restore.sh
     GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-GrafanaSecretPass123!}
     INFLUXDB_URL: "http://influxdb:8086"
   ```
-* **Власне доопрацювання:** Самостійно запущено та перевірено стек через командний рядок (`docker compose ps`), перевірено роботу OpenHAB, InfluxDB та Grafana, зроблено скріншоти в каталозі `docs/` і підготовлено репозиторій до здачі.
